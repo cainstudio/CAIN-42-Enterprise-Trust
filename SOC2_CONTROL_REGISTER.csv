@@ -1,0 +1,25 @@
+control_id,criterion,control_objective,mapped_implementation,exists_in_code,classification,evidence,operating_effectiveness_notes
+CC1.1,CC1.1,Commitment to integrity/ethical values,cain_security_engine.py,NO,NOT IMPLEMENTED,Referenced file does not exist,Code of conduct enforcement not found
+CC1.2,CC1.2,Oversight of AI systems,TrustStateEngine + TrustGraph,YES,IMPLEMENTED AND EVIDENCED,Source + 26/37 tests passing,Design only; no independent oversight evidence
+CC1.3,CC1.3,Structure/authority/responsibility,EnterpriseTenantManager RBAC,YES,IMPLEMENTED AND EVIDENCED,Source + 31 tests passing,Design only
+CC2.1,CC2.1,Competence,Skill matrix (cain_deployment_integration.py),NO,NOT IMPLEMENTED,Referenced file does not exist,
+CC2.2,CC2.2,Performance evaluation/communication,TrustStateEngine metrics,YES,IMPLEMENTED AND EVIDENCED,Source + 26 tests passing,Design only
+CC3.1,CC3.1,Specifies objectives,MCPGate capability spec,YES,IMPLEMENTED AND EVIDENCED,Source + 26 tests passing,
+CC3.2,CC3.2,Risk identification,cain_adversarial_engine.py,NO,DOCUMENTED ONLY,File missing; a different cain_adversarial_suite.py exists under /opt/cain,13 adversarial tests pass but against different module
+CC4.1,CC4.1,Selects/develops control activities,SecurityContext,YES,IMPLEMENTED AND EVIDENCED,Source + 28 tests passing,
+CC4.2,CC4.2,General controls over technology,cain_mcpgate.py,YES,IMPLEMENTED AND EVIDENCED,Source + 26 tests passing,7 bypass patterns verified
+CC5.1,CC5.1,Ongoing/separate evaluations,TrustGraph,YES,IMPLEMENTED AND EVIDENCED,Source + 37 tests passing,
+CC5.2,CC5.2,Communicates deficiencies,ActionProof,YES,IMPLEMENTED AND EVIDENCED,Source + 28 tests passing,HMAC non-repudiation verified
+CC6.1,CC6.1,Logical/physical access controls,MCPGate + tenant manager,YES,IMPLEMENTED AND EVIDENCED,Source + tests,Default-deny verified
+CC6.2,CC6.2,User registration/authorization,MCPGate capabilities + RBAC,YES,IMPLEMENTED AND EVIDENCED,Source + tests,
+CC6.3,CC6.3,Access to technology/info,SecurityContext boundary,YES,IMPLEMENTED AND EVIDENCED,Source + 28 tests,
+CC6.4,CC6.4,Malware detection/prevention,cain_adversarial_engine.py,NO,DOCUMENTED ONLY,File missing,
+CC6.5,CC6.5,Boundary protection,SecurityContext + TrustGraph,YES,IMPLEMENTED AND EVIDENCED,Source + tests,
+CC6.6,CC6.6,Transaction authorization,ActionProof + MCPGate,YES,IMPLEMENTED AND EVIDENCED,Source + 54 tests,Intent-before-action verified
+CC6.7,CC6.7,Security for vulnerable systems,TrustStateEngine quarantine,YES,IMPLEMENTED AND EVIDENCED,Source + tests,Quarantine threshold logic present
+CC6.8,CC6.8,Role-based access controls,EnterpriseRBAC + MCPGate,YES,IMPLEMENTED AND EVIDENCED,Source + 31 tests,3-role model verified
+CC7.1,CC7.1,System operations management,TrustStateEngine + TrustGraph,YES,IMPLEMENTED AND EVIDENCED,Source + tests,
+CC7.2,CC7.2,Change management,ActionProof + MCPGate,YES,IMPLEMENTED AND EVIDENCED,Source + 28 tests,State-change manifest verified
+CC7.3,CC7.3,Security incident management,TrustStateEngine + SecurityContext,YES,IMPLEMENTED AND EVIDENCED,Source + tests,
+CC8.1,CC8.1,Business continuity/DR,3-node BFT cluster (cain_cluster.py),YES,IMPLEMENTED EVIDENCE INCOMPLETE,cain_cluster.py exists; BFT tests (21) pass; NO operational DR evidence over a period,
+CC8.2,CC8.2,Data backup/recovery,EnterpriseTenantManager audit log,YES,IMPLEMENTED EVIDENCE INCOMPLETE,Tamper-evident audit log exists; recovery procedure not demonstrated operationally,

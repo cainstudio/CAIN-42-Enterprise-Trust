@@ -1,0 +1,19 @@
+article,obligation,mapped_implementation,exists_in_code,classification,evidence,remediation
+Art5,Principles (lawfulness/minimization/accountability),MCPGate + SecurityContext + ActionProof,YES,PARTIALLY IMPLEMENTED,Real access-control and audit code exists; 'purpose limitation' is an authorization-scope mechanism not a lawful-basis determination,Requires lawful-basis analysis per deployment
+Art6,Lawful basis,EnterpriseRBAC + 'ConsentManager',PARTIAL,DOCUMENTED ONLY,ConsentManager exists only as markdown snippet; RBAC is not a lawful basis,Requires legal assessment of actual processing
+Art7,Conditions for consent,ConsentManager (cain_governance_compliance.py),NO,DOCUMENTED ONLY,Referenced file and class not implemented,Not implemented
+Art12-14,Transparency/information,DSARHandler,NO,DOCUMENTED ONLY,Illustrative snippet only,Not implemented
+Art15,Right of access,DSARHandler,NO,DOCUMENTED ONLY,Illustrative snippet only,Not implemented
+Art16,Right to rectification,DataRectification,NO,DOCUMENTED ONLY,Illustrative snippet only,Not implemented
+Art17,Right to erasure,RightToErasure,NO,DOCUMENTED ONLY,Illustrative snippet only,Not implemented
+Art18,Right to restriction,RestrictionHandler,NO,NOT IMPLEMENTED,Class missing entirely,Not implemented
+Art19,Notification to recipients,Downstream notification (DataRectification snippet),NO,DOCUMENTED ONLY,Illustrative snippet only,Not implemented
+Art20,Data portability,DataPortability,NO,DOCUMENTED ONLY,Illustrative snippet only,Not implemented
+Art21,Right to object,ObjectionHandler,NO,NOT IMPLEMENTED,Class missing entirely,Not implemented
+Art25,Protection by design/default,PrivacyByDesignEnforcer (cain_security_engine.py),NO,DOCUMENTED ONLY,Referenced file missing; default-deny MCPGate is a related real control,Partial (MCPGate default-deny is design-by-default; privacy-specific enforcer not implemented)
+Art28,Processor obligations,Not mapped,YES,NOT APPLICABLE INCOMPLETE,No DPA/subprocessor register found,Requires DPA template + subprocessor register
+Art30,Records of processing,RecordsOfProcessing (cain_governance_compliance.py),NO,DOCUMENTED ONLY,Referenced file missing,Not implemented
+Art32,Security of processing,Real modules (MCPGate/ActionProof/etc.),YES,IMPLEMENTED AND EVIDENCED,222 tests pass; HMAC/token/RBAC real,Design effectiveness only; no operational security evidence
+Art33-34,Breach notification,DataBreachHandler (cain_security_engine.py),NO,DOCUMENTED ONLY,Referenced file missing; no 72h notification procedure implemented,Not implemented
+Art35,DPIA,DPIAHandler (cain_governance_compliance.py),NO,DOCUMENTED ONLY,Referenced file missing,Not implemented
+Art44-49,International transfers,InternationalTransferHandler (cain_federation.py),NO,DOCUMENTED ONLY,Referenced file missing,Not implemented
