@@ -71,4 +71,4 @@ No independent examination has occurred.
 
 **SOC 2 Type II: NOT ATTESTED — readiness mapping only.**
 **GDPR: NOT CERTIFIED — implementation assessment only; several obligations require qualified privacy counsel.**
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external replications: 0.**
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent scientific replication of an RSI result: none yet.**

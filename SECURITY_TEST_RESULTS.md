@@ -46,4 +46,4 @@ re-derived in this audit. Treated as **partially verified**.
 
 - Unit tests only; no fuzzing, no independent pen test, no external review.
 - No evidence was collected that these controls operated continuously over any period.
-- Independent external replications of CAIN-42's security claims: **0**.
+- Independent external replications of CAIN-42's security claims: **none yet** (no outside party has re-run these tests).

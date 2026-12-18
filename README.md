@@ -3,7 +3,7 @@
 **CAIN-42 | Enterprise Autonomous AI Control Infrastructure**
 *Authorization, execution enforcement, auditability, and security-conscious governance for autonomous AI systems.*
 
-**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent external replications: 0**
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED · Independent scientific replication of an RSI result: none yet**
 
 This is the canonical, evidence-backed enterprise trust package. It states what CAIN-42 has **verified
 through implementation and testing**, what is **documented but not implemented**, and what is **not
@@ -60,4 +60,4 @@ independent attestation exists).
 Enterprise security posture and the Project Genesis RSI research program are separate domains and are
 reported separately. No enterprise claim implies any scientific RSI result, and vice versa.
 
-*No SOC 2, ISO, or GDPR certification is claimed. No external replication has occurred.*
+*No SOC 2, ISO, or GDPR certification is claimed. No outside party has re-run these security tests. Outside checks of other CAIN-42 work (Darla Brown's signed, self-declared independent re-run of the frozen KSR-81R engine; Amanda's signed, paid offline review) are listed at https://github.com/cainstudio/cainstudio/blob/main/VERIFICATION_STATUS.md.*
